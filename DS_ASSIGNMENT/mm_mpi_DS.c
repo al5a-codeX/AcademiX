@@ -1,4 +1,4 @@
-/* Matrix multiplication with MPI.
+/* Matrix multiplication with MPI. */
 
 #include <stdio.h>
 #include <stdlib.h>
