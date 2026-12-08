@@ -1,6 +1,5 @@
-/* Matrix multiplication with MPI, second style.
- * Same steps and output as matrix_mpi.c, written with typedefs, macros,
- * calloc, and a summary struct. Default size is 10; pass N to change it. */
+/* Matrix multiplication with MPI.
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <mpi.h>
